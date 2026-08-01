@@ -21,3 +21,8 @@
 - Microsoft Excel
 - Git & GitHub
 
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/amit-pilkhwal-30b397420/
+- Email: amitpilkhwal20@gmail.com
+
+⭐ Thanks for visiting my profile!
