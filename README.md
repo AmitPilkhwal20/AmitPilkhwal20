@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Amit Pilkhwal 👋
 
-<!--
-**AmitPilkhwal20/AmitPilkhwal20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Application Student  
+💻 Tech Enthusiast & Aspiring Developer  
+🌱 Currently learning Full-Stack Development and Data Analytics
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Building personal projects to strengthen my skills
+- 🌱 Currently learning Python, Data Structures & Algorithms (DSA), OOP, SQL, and Data Analytics
+- 💡 Passionate about problem-solving and open-source contributions
+- 📚 Continuously learning new technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Python
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- NumPy
+- Pandas
+- Matplotlib
+- SQL
+- Microsoft Excel
+- Git & GitHub
+
